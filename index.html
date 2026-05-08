@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Controle de Alunos</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <h1>Controle de Médias dos Alunos</h1>
+
+    <form id="formAluno">
+
+        <input
+            type="text"
+            id="nome"
+            placeholder="Nome do aluno"
+            required
+        >
+
+        <input
+            type="number"
+            id="nota1"
+            placeholder="Nota 1"
+            min="0"
+            max="10"
+            required
+        >
+
+        <input
+            type="number"
+            id="nota2"
+            placeholder="Nota 2"
+            min="0"
+            max="10"
+            required
+        >
+
+        <input
+            type="number"
+            id="nota3"
+            placeholder="Nota 3"
+            min="0"
+            max="10"
+            required
+        >
+
+        <button type="submit">
+            Adicionar
+        </button>
+
+        <button type="button" id="btnAtualizar">
+            Atualizar
+        </button>
+
+        <button type="button" id="btnLimpar">
+            Limpar
+        </button>
+
+    </form>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Nota 1</th>
+                <th>Nota 2</th>
+                <th>Nota 3</th>
+                <th>Média</th>
+                <th>Situação</th>
+                <th>Ações</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="tabela">
+
+        </tbody>
+
+    </table>
+
+    <canvas id="grafico"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
